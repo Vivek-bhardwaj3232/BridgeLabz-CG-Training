@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
 
 # ☕ BridgeLabz — Capgemini Pre-Onboarding Training
 
@@ -6,7 +6,7 @@
 
 ![Java](https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active-2EA44F?style=for-the-badge)
-![Problems](https://img.shields.io/badge/Solved-15%20Programs-0070AD?style=for-the-badge)
+![Problems](https://img.shields.io/badge/Solved-24%20Programs-0070AD?style=for-the-badge)
 ![Branch](https://img.shields.io/badge/Branch-main-181717?style=for-the-badge&logo=github)
 
 </div>
@@ -28,9 +28,9 @@ This repository maintains my daily **logical thinking and Java coding assignment
 
 | Metric | Count |
 | :--- | :---: |
-| 📅 **Training Days Logged** | 4 Days (`Day1` – `Day4`) |
-| 💻 **Total Java Programs** | 15 |
-| ✅ **Completed** | 15 / 15 |
+| 📅 **Training Days Logged** | 6 Days (`Day1` – `Day6`) |
+| 💻 **Total Java Programs** | 24 |
+| ✅ **Completed** | 24 / 24 |
 
 ---
 
@@ -57,6 +57,17 @@ BridgeLabz-CG-Training/
 │   ├── ExactChangeCoin.java
 │   ├── ParcelDelivery.java
 │   └── TrainArrival.java
+├── Day5/
+│   ├── BestProfitStreak.java
+│   ├── GridRowZeroCleaner.java
+│   ├── PascalTriangle.java
+│   ├── RotateMatrix.java
+│   ├── SaddlePointSpotter.java
+│   └── SpiralMatrix.java
+├── Day6/
+│   ├── HollowDiamond.java
+│   ├── LongestConsecutiveRun.java
+│   └── StockProfit.java
 └── README.md
 ```
 
@@ -81,6 +92,15 @@ BridgeLabz-CG-Training/
 | **Day 4** | [ExactChangeCoin.java](./Day4/ExactChangeCoin.java) | Coin denomination breakdown | ✅ Done |
 | **Day 4** | [ParcelDelivery.java](./Day4/ParcelDelivery.java) | Delivery charges & conditions | ✅ Done |
 | **Day 4** | [TrainArrival.java](./Day4/TrainArrival.java) | Schedule & arrival timing | ✅ Done |
+| **Day 5** | [BestProfitStreak.java](./Day5/BestProfitStreak.java) | Maximum profit streak calculation | ✅ Done |
+| **Day 5** | [GridRowZeroCleaner.java](./Day5/GridRowZeroCleaner.java) | 2D array & matrix manipulation | ✅ Done |
+| **Day 5** | [PascalTriangle.java](./Day5/PascalTriangle.java) | Pascal triangle generation | ✅ Done |
+| **Day 5** | [RotateMatrix.java](./Day5/RotateMatrix.java) | Matrix rotation operations | ✅ Done |
+| **Day 5** | [SaddlePointSpotter.java](./Day5/SaddlePointSpotter.java) | Matrix traversal & saddle point detection | ✅ Done |
+| **Day 5** | [SpiralMatrix.java](./Day5/SpiralMatrix.java) | Spiral matrix traversal | ✅ Done |
+| **Day 6** | [HollowDiamond.java](./Day6/HollowDiamond.java) | Pattern printing & nested loops | ✅ Done |
+| **Day 6** | [LongestConsecutiveRun.java](./Day6/LongestConsecutiveRun.java) | Consecutive sequence detection | ✅ Done |
+| **Day 6** | [StockProfit.java](./Day6/StockProfit.java) | Stock buying & selling profit logic | ✅ Done |
 
 ---
 
@@ -110,3 +130,4 @@ git push origin main
 <div align="center">
   <sub>Maintained by <a href="https://github.com/Vivek-bhardwaj3232">Vivek Bhardwaj</a> · BridgeLabz & Capgemini Pre-Onboarding Training</sub>
 </div>
+-->
