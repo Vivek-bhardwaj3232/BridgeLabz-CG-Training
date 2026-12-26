@@ -1,4 +1,4 @@
-<!-- <div align="center">
+<div align="center">
 
 # ☕ BridgeLabz — Capgemini Pre-Onboarding Training
 
@@ -130,4 +130,3 @@ git push origin main
 <div align="center">
   <sub>Maintained by <a href="https://github.com/Vivek-bhardwaj3232">Vivek Bhardwaj</a> · BridgeLabz & Capgemini Pre-Onboarding Training</sub>
 </div>
--->
